@@ -1,0 +1,303 @@
+/*
+  File: src/css/Navbar.css
+  EN: Stylesheet for the sticky navigation bar, search bar, cart badge, user menu, and responsive breakpoints.
+  HI: Sticky navbar, search bar, cart badge, user menu, aur tablet/mobile responsive design ke CSS styles.
+*/
+
+/* EN: Universal box-sizing reset for predictable element sizing. */
+/* HI: Consistent width/height calculation ke liye box-sizing: border-box set karta hai. */
+* {
+  box-sizing: border-box;
+}
+
+/* EN: Main sticky header bar with shadow and horizontal flex layout. */
+/* HI: Top par sticky rehne wala main navbar container with shadow aur flex layout. */
+.navbar-container {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* EN: Brand logo typography and green highlight accent. */
+/* HI: Brand logo ka font size/weight aur green color highlight. */
+/* Logo */
+
+.navbar-logo a {
+  font-size: 28px;
+  font-weight: 800;
+  color: #252525;
+  text-decoration: none;
+}
+
+.navbar-logo img {
+  display: block;
+  width: 200px;
+  height: 70px;
+  object-fit: contain;
+}
+
+/* EN: Wrapper grouping nav links, search bar, and actions horizontally. */
+/* HI: Nav links, search bar, aur action buttons ko ek row mein rakhne wala wrapper. */
+/* Navbar Content */
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* EN: Navigation link spacing, default color, hover, and active state styles. */
+/* HI: Navigation links ki spacing, default color, aur hover/active green highlight. */
+/* Navigation Links */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #299447;
+}
+
+/* EN: Pill-shaped search input container and green submit button. */
+/* HI: Rounded search bar box aur uske right side ka green search button. */
+/* Search Bar */
+
+.navbar-search {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dddddd;
+  border-radius: 25px;
+  overflow: hidden;
+  background: #f8f8f8;
+  height: 42px;
+}
+
+.navbar-search input {
+  width: 180px;
+  padding: 10px 14px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+}
+
+.navbar-search button {
+  width: 42px;
+  height: 42px;
+  border: none;
+  background: #299447;
+  color: white;
+  cursor: pointer;
+}
+
+/* EN: Right-side cart icon, count badge, and Login/Register button styles. */
+/* HI: Cart icon, red count badge, aur Login/Register buttons ke styles. */
+/* Navbar Actions */
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cart-icon {
+  position: relative;
+  color: #299447;
+  font-size: 23px;
+  text-decoration: none;
+}
+
+.cart-count {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: #ef4444;
+  color: white;
+  font-size: 10px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-btn,
+.register-btn {
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-btn {
+  color: #299447;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.register-btn {
+  background: #299447;
+  color: white;
+}
+
+.register-btn:hover {
+  background: #207638;
+  color: white;
+}
+
+/* EN: Mobile menu toggle button (hidden on desktop, visible on mobile). */
+/* HI: Mobile hamburger button (desktop par hidden aur mobile par visible). */
+/* Hamburger */
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #299447;
+  cursor: pointer;
+}
+
+/* EN: Tablet breakpoint tightening padding, gaps, and search input width. */
+/* HI: Tablet screen ke liye padding, gap, aur search box ki width thodi chhoti karta hai. */
+/* Tablet */
+
+@media (max-width: 1100px) {
+
+  .navbar-container {
+    padding: 12px 3%;
+  }
+
+  .navbar-content {
+    gap: 15px;
+  }
+
+  .navbar-links {
+    gap: 15px;
+  }
+
+  .navbar-search input {
+    width: 140px;
+  }
+
+}
+
+/* EN: Mobile breakpoint enabling hamburger menu and stacking navbar sections vertically. */
+/* HI: Mobile screen par hamburger button dikhata hai aur navbar content ko vertical stack karta hai. */
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .navbar-container {
+    min-height: 70px;
+    padding: 12px 5%;
+    flex-wrap: wrap;
+  }
+
+  .navbar-logo a {
+    font-size: 25px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar-content {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px 0 10px;
+  }
+
+  .navbar-content.active {
+    display: flex;
+  }
+
+  .navbar-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .navbar-links a {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .navbar-search {
+    width: 100%;
+  }
+
+  .navbar-search input {
+    width: 100%;
+    flex: 1;
+  }
+
+  .navbar-actions {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+  }}
+
+/* EN: Authenticated user menu bar displaying greeting, account links, and logout button. */
+/* HI: Logged-in user ke liye welcome text, profile/order links, aur logout button ka layout. */
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.welcome-user {
+  color: #218838;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.user-menu a {
+  color: #333;
+  font-size: 14px;
+}
+
+.logout-btn {
+  background: #218838;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* EN: Stack user menu items vertically on mobile viewports. */
+/* HI: Mobile screen par user menu ke items ko upar-neeche vertical arrange karta hai. */
+@media (max-width: 768px) {
+  .user-menu {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+}

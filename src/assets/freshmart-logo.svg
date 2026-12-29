@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <!-- Green Gradients -->
+    <linearGradient id="bagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2ecc71"/>
+      <stop offset="100%" stop-color="#219653"/>
+    </linearGradient>
+    <linearGradient id="leafLightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4cd964"/>
+      <stop offset="100%" stop-color="#27ae60"/>
+    </linearGradient>
+    <linearGradient id="leafDarkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#27ae60"/>
+      <stop offset="100%" stop-color="#1e8449"/>
+    </linearGradient>
+    <!-- Orange Gradient for 'Mart' -->
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff9500"/>
+      <stop offset="100%" stop-color="#ff6b00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Clean White Background -->
+  <rect width="800" height="600" fill="#ffffff" rx="24"/>
+
+  <!-- Icon Group Centered at (400, 230) -->
+  <g id="freshmart-icon" transform="translate(0, -10)">
+    <!-- Shopping Bag Handle -->
+    <path d="M 358 175 L 358 142 C 358 112, 442 112, 442 142 L 442 175"
+          fill="none" stroke="url(#bagGrad)" stroke-width="14" stroke-linecap="round"/>
+
+    <!-- Shopping Bag Body (Open on bottom-right to merge with leaf) -->
+    <path d="M 314 218 L 308 188 C 306 177, 314 168, 325 168 L 475 168 C 486 168, 494 177, 492 188 L 489 203"
+          fill="none" stroke="url(#bagGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 326 276 L 331 300 C 334 314, 346 324, 360 324 L 405 324"
+          fill="none" stroke="url(#bagGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Handle Attachment Rivets -->
+    <circle cx="358" cy="186" r="8.5" fill="#27ae60"/>
+    <circle cx="442" cy="186" r="8.5" fill="#27ae60"/>
+
+    <!-- Speed / Delivery Motion Lines (Left Side) -->
+    <path d="M 242 215 Q 290 236, 355 234 Q 290 245, 242 215 Z" fill="url(#bagGrad)"/>
+    <path d="M 258 242 Q 305 256, 382 252 Q 305 267, 258 242 Z" fill="url(#bagGrad)"/>
+    <path d="M 278 267 Q 315 277, 362 274 Q 315 286, 278 267 Z" fill="url(#bagGrad)"/>
+
+    <!-- Fresh Leaf Emblem (Bottom Right) -->
+    <!-- Upper Leaf Blade -->
+    <path d="M 392 308 C 402 250, 452 218, 514 202 C 495 258, 452 292, 392 308 Z"
+          fill="url(#leafLightGrad)"/>
+    <!-- Lower Leaf Blade -->
+    <path d="M 392 308 C 452 292, 495 258, 514 202 C 526 275, 476 334, 398 331 C 378 330, 362 326, 352 322 C 370 320, 382 315, 392 308 Z"
+          fill="url(#leafDarkGrad)"/>
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="400" y="425"
+        text-anchor="middle"
+        font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+        font-size="78"
+        font-weight="800"
+        letter-spacing="-1.5">
+    <tspan fill="#27ae60">Fresh</tspan><tspan fill="url(#orangeGrad)">Mart</tspan>
+  </text>
+</svg>

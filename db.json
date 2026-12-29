@@ -1,0 +1,632 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "All Products",
+      "slug": "all"
+    },
+    {
+      "id": "2",
+      "name": "Vegetables",
+      "slug": "vegetables"
+    },
+    {
+      "id": "3",
+      "name": "Fruits",
+      "slug": "fruits"
+    },
+    {
+      "id": "4",
+      "name": "Leafy Vegetables",
+      "slug": "leafy-vegetables"
+    },
+    {
+      "id": "5",
+      "name": "Dairy Products",
+      "slug": "dairy"
+    },
+    {
+      "id": "6",
+      "name": "Organic Products",
+      "slug": "organic"
+    }
+  ],
+  "products": [
+    {
+      "id": "1001",
+      "name": "Tomato",
+      "category": "Vegetables",
+      "price": 30,
+      "unit": "kg",
+      "image": "/images/vegetables/tomato.jpg",
+      "stock": 50,
+      "description": "Fresh quality tomato selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1002",
+      "name": "Potato",
+      "category": "Vegetables",
+      "price": 25,
+      "unit": "kg",
+      "image": "/images/vegetables/potato.jpg",
+      "stock": 60,
+      "description": "Fresh quality potato selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1003",
+      "name": "Onion",
+      "category": "Vegetables",
+      "price": 35,
+      "unit": "kg",
+      "image": "/images/vegetables/onion.jpg",
+      "stock": 45,
+      "description": "Fresh quality onion selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1004",
+      "name": "Carrot",
+      "category": "Vegetables",
+      "price": 40,
+      "unit": "kg",
+      "image": "/images/vegetables/carrot.jpg",
+      "stock": 35,
+      "description": "Fresh quality carrot selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1005",
+      "name": "Capsicum",
+      "category": "Vegetables",
+      "price": 50,
+      "unit": "kg",
+      "image": "/images/vegetables/capsicum.jpg",
+      "stock": 25,
+      "description": "Fresh quality capsicum selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1006",
+      "name": "Brinjal",
+      "category": "Vegetables",
+      "price": 45,
+      "unit": "kg",
+      "image": "/images/vegetables/brinjal.jpg",
+      "stock": 22,
+      "description": "Fresh quality brinjal selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1007",
+      "name": "Cabbage",
+      "category": "Vegetables",
+      "price": 30,
+      "unit": "piece",
+      "image": "/images/vegetables/cabbage.jpg",
+      "stock": 20,
+      "description": "Fresh quality cabbage selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1008",
+      "name": "Cauliflower",
+      "category": "Vegetables",
+      "price": 40,
+      "unit": "piece",
+      "image": "/images/vegetables/cauliflower.jpg",
+      "stock": 18,
+      "description": "Fresh quality cauliflower selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1009",
+      "name": "Green Beans",
+      "category": "Vegetables",
+      "price": 65,
+      "unit": "kg",
+      "image": "/images/vegetables/beans.jpg",
+      "stock": 20,
+      "description": "Fresh quality green beans selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1010",
+      "name": "Okra",
+      "category": "Vegetables",
+      "price": 45,
+      "unit": "kg",
+      "image": "/images/vegetables/okra.jpg",
+      "stock": 18,
+      "description": "Fresh quality okra selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1011",
+      "name": "Apple",
+      "category": "Fruits",
+      "price": 120,
+      "unit": "kg",
+      "image": "/images/fruits/apple.jpg",
+      "stock": 35,
+      "description": "Fresh quality apple selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1012",
+      "name": "Banana",
+      "category": "Fruits",
+      "price": 50,
+      "unit": "dozen",
+      "image": "/images/fruits/banana.jpg",
+      "stock": 45,
+      "description": "Fresh quality banana selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1013",
+      "name": "Orange",
+      "category": "Fruits",
+      "price": 80,
+      "unit": "kg",
+      "image": "/images/fruits/orange.jpg",
+      "stock": 30,
+      "description": "Fresh quality orange selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1014",
+      "name": "Mango",
+      "category": "Fruits",
+      "price": 140,
+      "unit": "kg",
+      "image": "/images/fruits/mango.jpg",
+      "stock": 20,
+      "description": "Fresh quality mango selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1015",
+      "name": "Grapes",
+      "category": "Fruits",
+      "price": 90,
+      "unit": "kg",
+      "image": "/images/fruits/grapes.jpg",
+      "stock": 22,
+      "description": "Fresh quality grapes selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1016",
+      "name": "Pomegranate",
+      "category": "Fruits",
+      "price": 160,
+      "unit": "kg",
+      "image": "/images/fruits/pomegranate.jpg",
+      "stock": 16,
+      "description": "Fresh quality pomegranate selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1017",
+      "name": "Pineapple",
+      "category": "Fruits",
+      "price": 75,
+      "unit": "piece",
+      "image": "/images/fruits/pineapple.jpg",
+      "stock": 12,
+      "description": "Fresh quality pineapple selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1018",
+      "name": "Watermelon",
+      "category": "Fruits",
+      "price": 35,
+      "unit": "kg",
+      "image": "/images/fruits/watermelon.jpg",
+      "stock": 14,
+      "description": "Fresh quality watermelon selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1019",
+      "name": "Kiwi",
+      "category": "Fruits",
+      "price": 150,
+      "unit": "kg",
+      "image": "/images/fruits/kiwi.jpg",
+      "stock": 12,
+      "description": "Fresh quality kiwi selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1020",
+      "name": "Strawberry",
+      "category": "Fruits",
+      "price": 180,
+      "unit": "box",
+      "image": "/images/fruits/strawberry.jpg",
+      "stock": 10,
+      "description": "Fresh quality strawberry selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1021",
+      "name": "Spinach",
+      "category": "Leafy Vegetables",
+      "price": 20,
+      "unit": "bunch",
+      "image": "/images/leafy-vegetables/spinach.jpg",
+      "stock": 25,
+      "description": "Fresh quality spinach selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1022",
+      "name": "Coriander",
+      "category": "Leafy Vegetables",
+      "price": 15,
+      "unit": "bunch",
+      "image": "/images/leafy-vegetables/coriander.jpg",
+      "stock": 30,
+      "description": "Fresh quality coriander selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1023",
+      "name": "Mint",
+      "category": "Leafy Vegetables",
+      "price": 18,
+      "unit": "bunch",
+      "image": "/images/leafy-vegetables/mint.jpg",
+      "stock": 22,
+      "description": "Fresh quality mint selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1024",
+      "name": "Fenugreek Leaves",
+      "category": "Leafy Vegetables",
+      "price": 20,
+      "unit": "bunch",
+      "image": "/images/leafy-vegetables/fenugreek.jpg",
+      "stock": 20,
+      "description": "Fresh quality fenugreek leaves selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1025",
+      "name": "Lettuce",
+      "category": "Leafy Vegetables",
+      "price": 35,
+      "unit": "piece",
+      "image": "/images/leafy-vegetables/lettuce.jpg",
+      "stock": 15,
+      "description": "Fresh quality lettuce selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1026",
+      "name": "Amaranth Leaves",
+      "category": "Leafy Vegetables",
+      "price": 22,
+      "unit": "bunch",
+      "image": "/images/leafy-vegetables/amaranth.jpg",
+      "stock": 16,
+      "description": "Fresh quality amaranth leaves selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1027",
+      "name": "Dill Leaves",
+      "category": "Leafy Vegetables",
+      "price": 20,
+      "unit": "bunch",
+      "image": "/images/leafy-vegetables/dill.jpg",
+      "stock": 15,
+      "description": "Fresh quality dill leaves selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1028",
+      "name": "Spring Onion",
+      "category": "Leafy Vegetables",
+      "price": 25,
+      "unit": "bunch",
+      "image": "/images/leafy-vegetables/spring-onion.jpg",
+      "stock": 18,
+      "description": "Fresh quality spring onion selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1029",
+      "name": "Mustard Greens",
+      "category": "Leafy Vegetables",
+      "price": 24,
+      "unit": "bunch",
+      "image": "/images/leafy-vegetables/mustard-greens.jpg",
+      "stock": 14,
+      "description": "Fresh quality mustard greens selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1030",
+      "name": "Palak",
+      "category": "Leafy Vegetables",
+      "price": 20,
+      "unit": "bunch",
+      "image": "/images/leafy-vegetables/palak.jpg",
+      "stock": 20,
+      "description": "Fresh quality palak selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1031",
+      "name": "Milk",
+      "category": "Dairy Products",
+      "price": 30,
+      "unit": "500 ml",
+      "image": "/images/dairy/milk.jpg",
+      "stock": 60,
+      "description": "Fresh quality milk selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1032",
+      "name": "Curd",
+      "category": "Dairy Products",
+      "price": 35,
+      "unit": "500 g",
+      "image": "/images/dairy/curd.jpg",
+      "stock": 25,
+      "description": "Fresh quality curd selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1033",
+      "name": "Paneer",
+      "category": "Dairy Products",
+      "price": 90,
+      "unit": "200 g",
+      "image": "/images/dairy/paneer.jpg",
+      "stock": 20,
+      "description": "Fresh quality paneer selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1034",
+      "name": "Butter",
+      "category": "Dairy Products",
+      "price": 55,
+      "unit": "100 g",
+      "image": "/images/dairy/butter.jpg",
+      "stock": 18,
+      "description": "Fresh quality butter selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1035",
+      "name": "Cheese",
+      "category": "Dairy Products",
+      "price": 120,
+      "unit": "200 g",
+      "image": "/images/dairy/cheese.jpg",
+      "stock": 14,
+      "description": "Fresh quality cheese selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1036",
+      "name": "Fresh Cream",
+      "category": "Dairy Products",
+      "price": 65,
+      "unit": "250 ml",
+      "image": "/images/dairy/cream.jpg",
+      "stock": 15,
+      "description": "Fresh quality fresh cream selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1037",
+      "name": "Ghee",
+      "category": "Dairy Products",
+      "price": 160,
+      "unit": "500 ml",
+      "image": "/images/dairy/ghee.jpg",
+      "stock": 12,
+      "description": "Fresh quality ghee selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1038",
+      "name": "Buttermilk",
+      "category": "Dairy Products",
+      "price": 25,
+      "unit": "500 ml",
+      "image": "/images/dairy/buttermilk.jpg",
+      "stock": 30,
+      "description": "Fresh quality buttermilk selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1039",
+      "name": "Fresh Cheese",
+      "category": "Dairy Products",
+      "price": 100,
+      "unit": "200 g",
+      "image": "/images/dairy/fresh-cheese.jpg",
+      "stock": 12,
+      "description": "Fresh quality fresh cheese selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1040",
+      "name": "Lassi",
+      "category": "Dairy Products",
+      "price": 35,
+      "unit": "250 ml",
+      "image": "/images/dairy/lassi.jpg",
+      "stock": 20,
+      "description": "Fresh quality lassi selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1041",
+      "name": "Organic Rice",
+      "category": "Organic Products",
+      "price": 110,
+      "unit": "kg",
+      "image": "/images/organic/organic-rice.jpg",
+      "stock": 20,
+      "description": "Fresh quality organic rice selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1042",
+      "name": "Organic Wheat",
+      "category": "Organic Products",
+      "price": 65,
+      "unit": "kg",
+      "image": "/images/organic/organic-wheat.jpg",
+      "stock": 18,
+      "description": "Fresh quality organic wheat selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1043",
+      "name": "Organic Pulses",
+      "category": "Organic Products",
+      "price": 130,
+      "unit": "kg",
+      "image": "/images/organic/organic-pulses.jpg",
+      "stock": 15,
+      "description": "Fresh quality organic pulses selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1044",
+      "name": "Organic Honey",
+      "category": "Organic Products",
+      "price": 220,
+      "unit": "500 g",
+      "image": "/images/organic/organic-honey.jpg",
+      "stock": 12,
+      "description": "Fresh quality organic honey selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1045",
+      "name": "Organic Oil",
+      "category": "Organic Products",
+      "price": 260,
+      "unit": "1 L",
+      "image": "/images/organic/organic-oil.jpg",
+      "stock": 10,
+      "description": "Fresh quality organic oil selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1046",
+      "name": "Organic Sugar",
+      "category": "Organic Products",
+      "price": 90,
+      "unit": "kg",
+      "image": "/images/organic/organic-sugar.jpg",
+      "stock": 15,
+      "description": "Fresh quality organic sugar selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1047",
+      "name": "Organic Jaggery",
+      "category": "Organic Products",
+      "price": 85,
+      "unit": "kg",
+      "image": "/images/organic/organic-jaggery.jpg",
+      "stock": 14,
+      "description": "Fresh quality organic jaggery selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1048",
+      "name": "Organic Flour",
+      "category": "Organic Products",
+      "price": 95,
+      "unit": "kg",
+      "image": "/images/organic/organic-flour.jpg",
+      "stock": 16,
+      "description": "Fresh quality organic flour selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1049",
+      "name": "Organic Poha",
+      "category": "Organic Products",
+      "price": 75,
+      "unit": "kg",
+      "image": "/images/organic/organic-poha.jpg",
+      "stock": 15,
+      "description": "Fresh quality organic poha selected for your daily needs.",
+      "isAvailable": true
+    },
+    {
+      "id": "1050",
+      "name": "Organic Daliya",
+      "category": "Organic Products",
+      "price": 80,
+      "unit": "kg",
+      "image": "/images/organic/organic-daliya.jpg",
+      "stock": 14,
+      "description": "Fresh quality organic daliya selected for your daily needs.",
+      "isAvailable": true
+    }
+  ],
+  "banners": [
+    {
+      "id": "1",
+      "title": "Fresh Vegetables",
+      "subtitle": "Farm Fresh, Healthy & Natural",
+      "image": "/images/banners/banner1.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Fresh Fruits",
+      "subtitle": "Nature's Goodness",
+      "image": "/images/banners/banner2.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Organic Products",
+      "subtitle": "Live Healthy, Live Better",
+      "image": "/images/banners/banner3.jpg"
+    }
+  ],
+  "users": [
+    {
+      "name": "Harshal Patil",
+      "email": "timepass2024e@gmail.com",
+      "phone": "6765475891",
+      "password": "123456",
+      "id": "tcgIxDFtXhI"
+    },
+    {
+      "name": "Jolly",
+      "email": "jolly@gmail.com",
+      "phone": "6582764376",
+      "password": "123456",
+      "id": "H5QA4_be5kQ"
+    },
+    {
+      "name": "Jason",
+      "email": "jason@gmail.com",
+      "phone": "6582764376",
+      "password": "123abc",
+      "id": "Ek4GstCAzSU"
+    }
+  ],
+  "addresses": [],
+  "orders": [],
+  "cart": []
+}

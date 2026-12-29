@@ -1,0 +1,1 @@
+To Start the JSON server run command  = npx json-server --watch db.json --port 5000

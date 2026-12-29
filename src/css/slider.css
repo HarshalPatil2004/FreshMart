@@ -1,0 +1,47 @@
+
+/* Remove horizontal scrollbar */
+
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Slider Container */
+
+#freshMartSlider {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* Slider Images */
+
+#freshMartSlider .carousel-item img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+}
+#freshMartSlider .carousel-caption {
+  bottom: 100px;
+}
+
+#freshMartSlider .carousel-caption h2 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+#freshMartSlider .carousel-caption p {
+  font-size: 20px;
+}
+
+#freshMartSlider .carousel-caption .btn {
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-weight: 600;
+}/*
+  File: src/css/slider.css
+  EN: Placeholder stylesheet reserved for custom homepage Slider carousel styles (currently empty).
+  HI: Homepage Slider carousel ke custom styles ke liye placeholder stylesheet (abhi khaali hai).
+*/

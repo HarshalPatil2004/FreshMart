@@ -1,0 +1,35 @@
+
+/*
+  File: src/index.css
+  EN: Base global CSS reset and default typography rules for the application.
+  HI: Poori application ke liye base global CSS reset aur default font/color rules.
+*/
+
+/* EN: Reset default browser spacing and use border-box sizing everywhere. */
+/* HI: Browser ki default margin/padding hatata hai aur har element par border-box lagata hai. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* EN: Base font family, background, and text color for the document body. */
+/* HI: Pure page body ke liye default font, white background, aur dark text color. */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #333333;
+}
+
+/* EN: Remove default underlines from anchor links. */
+/* HI: Anchor links ki default underline hatata hai. */
+a {
+  text-decoration: none;
+}
+
+/* EN: Ensure buttons and inputs inherit the page font family. */
+/* HI: Buttons aur input fields ko page ka hi font family inherit karata hai. */
+button,
+input {
+  font-family: inherit;
+}

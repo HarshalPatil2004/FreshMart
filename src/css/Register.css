@@ -1,0 +1,105 @@
+/*
+  File: src/css/Register.css
+  EN: Stylesheet for the Register page form layout, inputs, submit button, and mobile responsiveness.
+  HI: Register page ke form layout, input fields, submit button, aur mobile responsive design ke CSS styles.
+*/
+
+/* EN: Full-height centered container for the registration screen. */
+/* HI: Register page ko screen ke center mein rakhne wala container. */
+.register-container {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: #f5f8f3;
+}
+
+/* EN: Elevated white card holding the registration form. */
+/* HI: Registration form ko wrap karne wala white shadow card. */
+.register-card {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* EN: Card heading and introductory subtitle styles. */
+/* HI: Register card ki green heading aur subtitle styling. */
+.register-card h2 {
+  text-align: center;
+  color: #218838;
+  margin-bottom: 10px;
+}
+
+.register-card > p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* EN: Form field group, labels, inputs, and green focus border. */
+/* HI: Form field spacing, label font, input styling, aur focus par green border. */
+.register-form-group {
+  margin-bottom: 17px;
+}
+
+.register-form-group label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: 600;
+}
+
+.register-form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.register-form-group input:focus {
+  border-color: #218838;
+}
+
+/* EN: Primary green registration submit button and hover state. */
+/* HI: Primary green register submit button aur hover effect. */
+.register-submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #218838;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.register-submit-btn:hover {
+  background: #17692b;
+}
+
+/* EN: Footer prompt linking existing users back to the login page. */
+/* HI: Existing users ko login page par le jane wala bottom link section. */
+.register-login-link {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+.register-login-link a {
+  color: #218838;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* EN: Reduce card padding on narrow mobile screens. */
+/* HI: Chhote mobile screens par card ki padding kam karta hai. */
+@media (max-width: 480px) {
+  .register-card {
+    padding: 25px 18px;
+  }
+}
